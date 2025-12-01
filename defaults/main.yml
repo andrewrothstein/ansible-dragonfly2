@@ -1,6 +1,6 @@
 ---
 # defaults file for dragonfly2
-dragonfly2_ver: 2.1.66
+dragonfly2_ver: 2.3.4
 dragonfly2_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -74,3 +74,113 @@ dragonfly2_checksums:
     linux-amd64: sha256:4abaa0c02842136fa9e6ae0f55ebbb288a907651e8f82c2ebb1b40abb4099be5
     # https://github.com/dragonflyoss/dragonfly/releases/download/v2.1.66/dragonfly-2.1.66-linux-arm64.tar.gz
     linux-arm64: sha256:410ac71eccd7216bb8c560234c7480ad8768faf17ccf2887687b47dd87b2ab4a
+  # https://github.com/dragonflyoss/dragonfly/releases/download/v2.1.67/checksums.txt
+  '2.1.67':
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.1.67/dragonfly-2.1.67-darwin-amd64.tar.gz
+    darwin-amd64: sha256:575d3264406acc32015aaab932306166c5920f914c78e84a29ae58c68abf3529
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.1.67/dragonfly-2.1.67-darwin-arm64.tar.gz
+    darwin-arm64: sha256:d224377bb320ba808d1461709648c171a8b371d461e9919c5b8b8622c7f8e1f9
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.1.67/dragonfly-2.1.67-linux-amd64.tar.gz
+    linux-amd64: sha256:903275e9a97e64ce1c7d11ae78dc0b16982f94237c86e8f00d3672b3ebcf45ef
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.1.67/dragonfly-2.1.67-linux-arm64.tar.gz
+    linux-arm64: sha256:72d5d0958a64abf4ed1aaa57e0991248f09567947b3a6728d649c4817b06d870
+  # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.0/checksums.txt
+  '2.2.0':
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.0/dragonfly-2.2.0-darwin-amd64.tar.gz
+    darwin-amd64: sha256:234c3f0141b6000364850805d7330578261796fd7dbdbcfe8c0c8bc85d4f29cc
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.0/dragonfly-2.2.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:95f88687682b16f023b12224ac6e0d560c8f962ecd81998ff57613979bbb19a2
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.0/dragonfly-2.2.0-linux-amd64.tar.gz
+    linux-amd64: sha256:c9ad3bc6a679f8ababbdd56b486da9206248e59d2e42c0220d7cca1c1cdd650d
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.0/dragonfly-2.2.0-linux-arm64.tar.gz
+    linux-arm64: sha256:75e908cce216020cf1cc0df7e1cf6bdc548c0bcfb90d2ce4feeb12a133f71358
+  # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.1/checksums.txt
+  '2.2.1':
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.1/dragonfly-2.2.1-darwin-amd64.tar.gz
+    darwin-amd64: sha256:d3a376d082bfbf750009ea97d38f7ecd3e0eb8458bc607c3645c0a9e2f77a8b3
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.1/dragonfly-2.2.1-darwin-arm64.tar.gz
+    darwin-arm64: sha256:6a5581ca1973c2b2b822bc91f0b25ac9807554bf68f4af7739388e16702bf903
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.1/dragonfly-2.2.1-linux-amd64.tar.gz
+    linux-amd64: sha256:c46c8dd7e9a10ac49205f64be87259501ad58c7a85d9fa167d29722705f015b9
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.1/dragonfly-2.2.1-linux-arm64.tar.gz
+    linux-arm64: sha256:d49b4ed0443c7402b22e3c4f31873dc568e7e7f6df51dc6fc20e953729ca2e65
+  # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.2/checksums.txt
+  '2.2.2':
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.2/dragonfly-2.2.2-darwin-amd64.tar.gz
+    darwin-amd64: sha256:54a4b9effe84d02d39ff027698093e01ded9022de33974da7d5963926527da70
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.2/dragonfly-2.2.2-darwin-arm64.tar.gz
+    darwin-arm64: sha256:1cb0b2c688162030b98e1dd2dac6103267f45914da9914f55a44696c5be48364
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.2/dragonfly-2.2.2-linux-amd64.tar.gz
+    linux-amd64: sha256:b06bba3390cc74657b727a26306ae41dd7d8ad9a99d6a82c9b00f676362f0d4b
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.2/dragonfly-2.2.2-linux-arm64.tar.gz
+    linux-arm64: sha256:8495e4daeb115a8802311b7fa3b8b27a679987044f5d53b2e9ffd288847075cf
+  # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.3/checksums.txt
+  '2.2.3':
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.3/dragonfly-2.2.3-darwin-amd64.tar.gz
+    darwin-amd64: sha256:5ebb37be047b4813f523eb034c8e7f9934a2b57daf61d952a1fcecff5c6edc96
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.3/dragonfly-2.2.3-darwin-arm64.tar.gz
+    darwin-arm64: sha256:ce2ec94794c57909105247576bf35f02f2d9883d582d831c694b1d7a063cff0b
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.3/dragonfly-2.2.3-linux-amd64.tar.gz
+    linux-amd64: sha256:c8dfe17572e60b9b107a7eb7691b12916c85ada6702ebc0dc75df2dd8930fa38
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.3/dragonfly-2.2.3-linux-arm64.tar.gz
+    linux-arm64: sha256:9c1afedfad7c7188be779cc2599be9486024400c2bf42d19cd5de79200009e4a
+  # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.5/checksums.txt
+  '2.2.5':
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.5/dragonfly-2.2.5-darwin-amd64.tar.gz
+    darwin-amd64: sha256:01227ce277990ec952ab88cc239923a78412f56ba1d5bb16f521749afb0ce896
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.5/dragonfly-2.2.5-darwin-arm64.tar.gz
+    darwin-arm64: sha256:c3f7810a8555f678c3c6ecd2f3cd5dd832c394943c51526e701d6d463d79bd29
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.5/dragonfly-2.2.5-linux-amd64.tar.gz
+    linux-amd64: sha256:10d0ccfc63cd070e106b6492c2b7186cc7b617e6a14a9d8b6cb7afa5c740a21d
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.2.5/dragonfly-2.2.5-linux-arm64.tar.gz
+    linux-arm64: sha256:805864cae7b214bff9c2344a1cbbb63231a694a235a3668a5b7f3199de06151e
+  # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.0/checksums.txt
+  '2.3.0':
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.0/dragonfly-2.3.0-darwin-amd64.tar.gz
+    darwin-amd64: sha256:5d1a5f30e1041fba04edacc91d257e69e77d067e8e5423aa4a1a8f356e7b5a4d
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.0/dragonfly-2.3.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:c266357b3688efd03bf0f49c1e712267a309137918cb5265a8aeb664e418ae3c
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.0/dragonfly-2.3.0-linux-amd64.tar.gz
+    linux-amd64: sha256:48826f5d612f0697e769844243d571d3776e7e72133af402b8578e5995dc0f4e
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.0/dragonfly-2.3.0-linux-arm64.tar.gz
+    linux-arm64: sha256:b285d36ae3b16ae75dc41ab8b36d0e10cc81aeb79c60310fd69cb063c8d2be9c
+  # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.1/checksums.txt
+  '2.3.1':
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.1/dragonfly-2.3.1-darwin-amd64.tar.gz
+    darwin-amd64: sha256:d0f4fe33448e295d2bebc9a33156f0a9330d8a6543cd3d11296252832d3fb630
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.1/dragonfly-2.3.1-darwin-arm64.tar.gz
+    darwin-arm64: sha256:3c5f55eece82ec84b7932f26a9a17c9fd2669d2d73c90f5983a9d922c2bfa718
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.1/dragonfly-2.3.1-linux-amd64.tar.gz
+    linux-amd64: sha256:3c53ba38485f995c678ee9e43986256e28890206c504cc4df678a07edd75c627
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.1/dragonfly-2.3.1-linux-arm64.tar.gz
+    linux-arm64: sha256:e91cad8195c16a8734c8ab3c923d7a82685f94a09afd1a1a1b4bbc34d92145de
+  # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.2/checksums.txt
+  '2.3.2':
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.2/dragonfly-2.3.2-darwin-amd64.tar.gz
+    darwin-amd64: sha256:fa28ffddfc65fb2364cc7d5992d85ab86db9a1fa34cb4129757e2458e29db906
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.2/dragonfly-2.3.2-darwin-arm64.tar.gz
+    darwin-arm64: sha256:32cb1e00022777d089c0b960c4520718db9562e50ddf4e94e5e80e87a8ea1325
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.2/dragonfly-2.3.2-linux-amd64.tar.gz
+    linux-amd64: sha256:dad0125792afdcf1fd8a2c1b98caa939db80ccc817a05ec150de51a85825fa04
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.2/dragonfly-2.3.2-linux-arm64.tar.gz
+    linux-arm64: sha256:92c4f8146b7ab9ce9380ba2ebcc42e36695218156a13258120e280fe279edac3
+  # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.3/checksums.txt
+  '2.3.3':
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.3/dragonfly-2.3.3-darwin-amd64.tar.gz
+    darwin-amd64: sha256:0bd9a56dcd4f31b216c9797f7f1c5ef1bbaefde5da57b9c89686ab2fadf534c7
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.3/dragonfly-2.3.3-darwin-arm64.tar.gz
+    darwin-arm64: sha256:dfa505c5aaa94fb3640113e25a15aa0d2f98aba23c79e5df94d248219ed830c8
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.3/dragonfly-2.3.3-linux-amd64.tar.gz
+    linux-amd64: sha256:c9fa347ee11e63ba8fcb010a80aa042d418298992c33626dce81f78d6585150f
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.3/dragonfly-2.3.3-linux-arm64.tar.gz
+    linux-arm64: sha256:1cc41d1bd1a185d36f5a77da8b1c7f6c6a45303078c333104faaf6ac7c536900
+  # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.4/checksums.txt
+  '2.3.4':
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.4/dragonfly-2.3.4-darwin-amd64.tar.gz
+    darwin-amd64: sha256:16dd0f794c0dc1a585a46c47054582c8535cb00af69bcb7f4165a4f096a5afa7
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.4/dragonfly-2.3.4-darwin-arm64.tar.gz
+    darwin-arm64: sha256:ff7cc119d0bd8f9c51c30b59c90cdae7ec7b27ede3afac9068f44295406cf962
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.4/dragonfly-2.3.4-linux-amd64.tar.gz
+    linux-amd64: sha256:f20d896014ca3491931816e81e7063d510ae94321f19b2169e9c12e05b9bd91b
+    # https://github.com/dragonflyoss/dragonfly/releases/download/v2.3.4/dragonfly-2.3.4-linux-arm64.tar.gz
+    linux-arm64: sha256:7e5b992bdbba3cd0b150e69f293b7e01b2945ef7dd3edf28b201efcf60488600
